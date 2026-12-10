@@ -11,7 +11,10 @@ address, a memory, and a closing that lands).
 
 Three candidate letters are scored on those published criteria and
 the winner is written out, so the choice is made by the same order
-the judge uses rather than by taste alone.
+the judge uses rather than by taste alone. The winner is the
+pending-sell letter (471 characters): it is the only candidate
+whose lesson changes a number the writer checks before buying —
+the cost of leaving — rather than a habit of storage or counting.
 """
 
 import os
